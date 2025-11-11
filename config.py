@@ -256,6 +256,17 @@ def setup_config(translator=None):
             'epin': ''
         }
 
+        # Add AI API Keys configuration
+        default_config['AIKeys'] = {
+            'kimi_api_key': '',
+            'kimi_api_endpoint': 'https://api.moonshot.cn/v1',
+            'openai_api_key': '',
+            'anthropic_api_key': '',
+            'enable_kimi': 'false',
+            'enable_openai': 'false',
+            'enable_anthropic': 'false'
+        }
+
         # Read existing configuration and merge
         if os.path.exists(config_file):
             config.read(config_file, encoding='utf-8')

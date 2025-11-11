@@ -36,7 +36,8 @@
         "language_config_saved": "语言配置保存成功",
         "lang_invalid_choice": "选择无效。请输入以下选项之一：({lang_choices})",
         "restore_machine_id": "从备份恢复机器ID",
-        "manual_custom_auth": "手动自定义验证"
+        "manual_custom_auth": "手动自定义验证",
+        "kimi_api_config": "Kimi AI API 配置"
     },
     "languages": {
         "ar": "阿拉伯语",
